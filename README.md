@@ -93,3 +93,9 @@ A separate public-facing showcase interface may be introduced as the project exp
 The active source code and production-oriented implementation remain private.
 
 This repository is intended as a public product and technical showcase rather than a source-code release.
+
+---
+
+## Copyright Notice
+
+No permission is granted to reproduce, modify, distribute, sublicense, or commercially use the project materials, concepts, documentation, or visual assets outside the functionality provided by GitHub.
